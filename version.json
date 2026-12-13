@@ -1,0 +1,12 @@
+{
+  "versionCode": 26,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/momo1144-mo/tasabeeh-download/releases/download/v2.6/tasabeeh-2.6.apk",
+  "size": 13420545,
+  "sha256": "8d01b370aa7db468212e9efe53d873b2d65189b235942a1966b48b2e3e8b40db",
+  "notes": [
+    "إصلاح المصحف: الحروف والحركات بقت مظبوطة",
+    "الرجوع للمصحف وقائمة السور اتصلحوا"
+  ],
+  "publishedAt": "2026-12-13"
+}
